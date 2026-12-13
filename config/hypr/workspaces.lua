@@ -8,20 +8,27 @@ f[-1], f[0], f[1], f[2] - fullscreen state of the workspace. -1: no fullscreen, 
 ]]
 --
 hl.workspace_rule({
-  workspace = "r[11-20]",
-  layout = "scrolling",
+  workspace = "r[1]",
+  monitor = "HDMI-A-1",
+  layout = "floating",
 })
 hl.workspace_rule({
   workspace = "r[2-10]",
+  monitor = "HDMI-A-1",
   layout = "scrolling",
   layout_opts = {
     direction = "down",
   },
 })
 hl.workspace_rule({
-  workspace = "r[1]",
-  layout = "floating",
+  workspace = "r[11-20]",
+  layout = "scrolling",
+  monitor = "DP-3",
 })
-
+hl.workspace_rule({
+  workspace = "r[21-30]",
+  layout = "scrolling",
+  monitor = "DP-2",
+})
 hl.workspace_rule({ workspace = "w[tv1]", gaps_out = 5, gaps_in = 3 })
 hl.workspace_rule({ workspace = "f[1]", gaps_out = 5, gaps_in = 3 })

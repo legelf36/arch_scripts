@@ -1,11 +1,21 @@
 -- Window rules for Ghostty terminal.
 hl.window_rule({
   match = { class = "com.mitchellh.ghostty" },
-  opacity = "0.99 0.50",
+  opacity = "0.99 0.80",
 --  float = true,
 --  center = true,
 --  size = { 1000, 1000 }
 })
+
+-- Window rules for foot terminal.
+hl.window_rule({
+  match = { class = "foot" },
+  opacity = "0.99 0.80",
+--  float = true,
+--  center = true,
+--  size = { 1000, 1000 }
+})
+
 
 -- Window rule for X web-app.
 o.window({ class = "^chrome-x\\.com__-Default$" }, {
@@ -68,6 +78,14 @@ hl.window_rule({
   no_dim = true,
   float = false,
   workspace = 15
+})
+
+-- Window rule for iVMS-4200.
+hl.window_rule({
+  match = { class = "IVMS-4200" },
+  no_dim = true,
+  float = false,
+  workspace = 21
 })
 
 -- Window rule for zen browser.

@@ -113,12 +113,12 @@ rules = [
   { mime = "application/{pdf,doc,rtf,vnd.*}", fg = "#efbf04" },
 
   # broken links
-  { name = "*", is = "orphan", fg = "#8a8a8d" },
+  # { name = "*", is = "orphan", fg = "#8a8a8d" },
 
   # executables
-  { name = "*", is = "exec", fg = "#efbf04" },
+  # { name = "*", is = "exec", fg = "#efbf04" },
 
   # fallback
-  { name = "*", fg = "#bebebe" },
-  { name = "*/", fg = "#eaeaea" },
+  # { name = "*", fg = "#bebebe" },
+  # { name = "*/", fg = "#eaeaea" },
 ]

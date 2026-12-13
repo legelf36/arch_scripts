@@ -1,9 +1,9 @@
 LLM_BIN=/usr/bin/llama-server
+LLM_PORT=8080
+LLM_EXTRA=-np 1 -fa on --host 0.0.0.0
+LLM_AUTOSTOP=0
+LLM_CTX=16384
 LLM_NGL=99
 LLM_KV=-ctk q8_0 -ctv q8_0
-LLM_PORT=8080
-LLM_EXTRA=
-LLM_AUTOSTOP=0
-LLM_CTX=8192
 LLM_MODEL=/home/kim/models/Qwen3.5-4B-3D-Coder-Q4_K_M.gguf
 LLM_ALIAS=Qwen3.5-4B-3D-Coder-Q4_K_M

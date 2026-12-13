@@ -1,71 +1,13 @@
 {
-  "version": 1,
-  "idle": {
-    "screensaver": 150,
-    "lock": 300
-  },
   "bar": {
-    "position": "top",
-    "transparent": true,
+    "background": "none",
     "layout": {
-      "left": [
-        {
-          "id": "omarchy.menu"
-        },
-        {
-          "id": "tornikegomareli.spaces",
-          "showApps": "hoverOnly",
-          "hideEmpty": true,
-          "perMonitor": true
-        },
-        {
-          "id": "io.github.creolben.equalizer"
-        }
-      ],
       "center": [
         {
           "id": "io.github.mattwolfgang.clock",
           "format": "dddd h:mm AP",
           "formatAlt": "d MMMM 'W'ww yyyy",
           "verticalFormat": "HH\n—\nmm"
-        }
-      ],
-      "right": [
-        {
-          "id": "omarchy.tray"
-        },
-        {
-          "id": "ubruckhaus.llm-usage"
-        },
-        {
-          "id": "dexterhere.omallama"
-        },
-        {
-          "id": "io.github.momostifler96.omarchy-cleaner"
-        },
-        {
-          "id": "io.github.mtolhuys.disk-lens"
-        },
-        {
-          "id": "io.github.juliusmork-sys.monitor-settings-extender"
-        },
-        {
-          "id": "omarchy.keyboard-layout"
-        },
-        {
-          "id": "omarchy.agents"
-        },
-        {
-          "id": "omarchy.bluetooth"
-        },
-        {
-          "id": "omarchy.network"
-        },
-        {
-          "id": "omarchy.audio"
-        },
-        {
-          "id": "omarchy.power"
         }
       ],
       "centerBegin": [
@@ -82,10 +24,6 @@
               "zone": "America/Regina"
             },
             {
-              "name": "Sao Paulo",
-              "zone": "America/Sao_Paulo"
-            },
-            {
               "name": "London",
               "zone": "Europe/London"
             },
@@ -96,35 +34,114 @@
             {
               "name": "Tokyo",
               "zone": "Asia/Tokyo"
+            },
+            {
+              "name": "Tehran",
+              "zone": "Asia/Tehran"
+            },
+            {
+              "name": "Moscow",
+              "zone": "Europe/Moscow",
+              "lat": 55.75204,
+              "lon": 37.61781,
+              "region": "RU"
+            },
+            {
+              "name": "Palm Springs Estates",
+              "zone": "America/New_York",
+              "lat": 25.8826,
+              "lon": -80.30616,
+              "region": "Florida, US"
+            },
+            {
+              "name": "Shenzhen",
+              "zone": "Asia/Shanghai",
+              "lat": 22.54554,
+              "lon": 114.0683,
+              "region": "Guangdong, CN"
             }
-          ]
+          ],
+          "units": "C"
         },
         {
-          "id": "eduardodallecort.weather-radar",
           "alertsEnabled": true,
-          "alertRadiusKm": 150
+          "id": "eduardodallecort.weather-radar"
+        },
+        {
+          "id": "owee.weather",
+          "preferencesVersion": 1,
+          "temperatureMode": "C",
+          "formatMode": "english",
+          "autoRefresh": true
+        },
+        {
+          "id": "omarchy.system-update"
+        }
+      ],
+      "left": [
+        {
+          "id": "omarchy.menu"
+        },
+        {
+          "hideEmpty": true,
+          "id": "tornikegomareli.spaces",
+          "perMonitor": true,
+          "showApps": "hoverOnly"
         },
         {
           "id": "omarchy.spacer"
         },
         {
+          "id": "io.github.diegopluna.argus"
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.tray"
+        },
+        {
+          "id": "dexterhere.omallama"
+        },
+        {
+          "id": "ubruckhaus.llm-usage"
+        },
+        {
           "id": "dizziee.system-updates"
         },
         {
-          "id": "omaplug"
+          "id": "io.github.momostifler96.omarchy-cleaner"
         },
         {
-          "id": "omarchy.system-update"
+          "id": "omarchy.keyboard-layout"
         },
         {
-          "id": "omarchy.weather"
+          "id": "omarchy.bluetooth"
+        },
+        {
+          "id": "omarchy.network"
+        },
+        {
+          "id": "io.github.juliusmork-sys.monitor-settings-extender"
+        },
+        {
+          "id": "omarchy.agents"
+        },
+        {
+          "id": "io.github.creolben.equalizer"
+        },
+        {
+          "id": "omarchy.mv7plus"
+        },
+        {
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "omarchy.power"
         }
       ],
       "tray": []
     },
     "patrickfanella.monitor-bar": {
-      "version": 1,
-      "primary": "DP-3",
       "outputs": {
         "DP-3": {
           "mode": "full"
@@ -132,14 +149,25 @@
         "HDMI-A-1": {
           "mode": "hidden"
         }
-      }
-    }
+      },
+      "primary": "DP-3",
+      "version": 1
+    },
+    "position": "top"
   },
-  "plugins": [],
+  "cloneSourceRestores": [
+    "io.github.mattwolfgang.clock"
+  ],
   "disabledPlugins": [
     "omarchy.clock"
   ],
-  "cloneSourceRestores": [
-    "io.github.mattwolfgang.clock"
-  ]
+  "dock": {
+    "visibility": "hidden"
+  },
+  "idle": {
+    "lock": 300,
+    "screensaver": 150
+  },
+  "plugins": [],
+  "version": 1
 }
