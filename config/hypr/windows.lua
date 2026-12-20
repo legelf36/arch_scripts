@@ -9,11 +9,11 @@ hl.window_rule({
 
 -- Window rules for foot terminal.
 hl.window_rule({
+  size = { 1000, 1200 },
+  center = true,
   match = { class = "foot" },
-  opacity = "0.99 0.80",
+  opacity = "1.00 0.98",
 --  float = true,
---  center = true,
---  size = { 1000, 1000 }
 })
 
 
@@ -27,7 +27,7 @@ o.window({ class = "^chrome-x\\.com__-Default$" }, {
 -- Window rule for Omacut.
 hl.window_rule({
   match = { class = "omacut" },
---  workspace = 3,
+--  workspace = 13,
   no_dim = true,
   float = false,
   opacity = "1 1",
@@ -44,7 +44,7 @@ hl.window_rule({
   match = { class = "vlc" },
   workspace = 13,
   no_dim = true,
-  float = false,
+  float = true,
   opacity = "1 1",
 })
 
@@ -76,7 +76,7 @@ hl.window_rule({
 hl.window_rule({
   match = { class = "steam" },
   no_dim = true,
-  float = false,
+  float = true,
   workspace = 15
 })
 

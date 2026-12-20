@@ -4,20 +4,6 @@
     "layout": {
       "center": [
         {
-          "id": "io.github.mattwolfgang.clock",
-          "format": "dddd h:mm AP",
-          "formatAlt": "d MMMM 'W'ww yyyy",
-          "verticalFormat": "HH\n—\nmm"
-        }
-      ],
-      "centerBegin": [
-        {
-          "id": "omarchy.indicators"
-        }
-      ],
-      "centerEnd": [
-        {
-          "id": "omarchy.elsewhen",
           "cities": [
             {
               "name": "Regina",
@@ -40,39 +26,53 @@
               "zone": "Asia/Tehran"
             },
             {
-              "name": "Moscow",
-              "zone": "Europe/Moscow",
               "lat": 55.75204,
               "lon": 37.61781,
-              "region": "RU"
+              "name": "Moscow",
+              "region": "RU",
+              "zone": "Europe/Moscow"
             },
             {
-              "name": "Palm Springs Estates",
-              "zone": "America/New_York",
               "lat": 25.8826,
               "lon": -80.30616,
-              "region": "Florida, US"
+              "name": "Palm Springs Estates",
+              "region": "Florida, US",
+              "zone": "America/New_York"
             },
             {
-              "name": "Shenzhen",
-              "zone": "Asia/Shanghai",
               "lat": 22.54554,
               "lon": 114.0683,
-              "region": "Guangdong, CN"
+              "name": "Shenzhen",
+              "region": "Guangdong, CN",
+              "zone": "Asia/Shanghai"
             }
           ],
+          "id": "omarchy.elsewhen",
           "units": "C"
+        },
+        {
+          "format": "dddd h:mm AP",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "io.github.mattwolfgang.clock",
+          "verticalFormat": "HH\n—\nmm"
+        }
+      ],
+      "centerBegin": [
+        {
+          "id": "omarchy.indicators"
+        }
+      ],
+      "centerEnd": [
+        {
+          "autoRefresh": true,
+          "formatMode": "english",
+          "id": "owee.weather",
+          "preferencesVersion": 1,
+          "temperatureMode": "C"
         },
         {
           "alertsEnabled": true,
           "id": "eduardodallecort.weather-radar"
-        },
-        {
-          "id": "owee.weather",
-          "preferencesVersion": 1,
-          "temperatureMode": "C",
-          "formatMode": "english",
-          "autoRefresh": true
         },
         {
           "id": "omarchy.system-update"
@@ -81,6 +81,13 @@
       "left": [
         {
           "id": "omarchy.menu"
+        },
+        {
+          "id": "io.github.twiking.omacontrol",
+          "showActiveSwitchCount": false
+        },
+        {
+          "id": "dizziee.system-updates"
         },
         {
           "hideEmpty": true,
@@ -92,7 +99,12 @@
           "id": "omarchy.spacer"
         },
         {
-          "id": "io.github.diegopluna.argus"
+          "id": "io.github.diegopluna.argus",
+          "show": [
+            "cpu",
+            "cputemp"
+          ],
+          "intervalSec": 1
         }
       ],
       "right": [
@@ -104,9 +116,6 @@
         },
         {
           "id": "ubruckhaus.llm-usage"
-        },
-        {
-          "id": "dizziee.system-updates"
         },
         {
           "id": "io.github.momostifler96.omarchy-cleaner"
@@ -136,6 +145,9 @@
           "id": "omarchy.audio"
         },
         {
+          "id": "omamail"
+        },
+        {
           "id": "omarchy.power"
         }
       ],
@@ -162,6 +174,19 @@
     "omarchy.clock"
   ],
   "dock": {
+    "pinned": [
+      "folio",
+      "omarchy-browser",
+      "omarchy-terminal",
+      "omacalc",
+      "omawrite",
+      "cliamp",
+      "Game Vibes",
+      "Oxygen Not Included",
+      "org.freecad.FreeCAD",
+      "gimp",
+      "omarchy-agent"
+    ],
     "visibility": "hidden"
   },
   "idle": {

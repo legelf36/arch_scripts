@@ -42,7 +42,7 @@ o.bind("SUPER + Q", "Close window", hl.dsp.window.close())
 --o.bind("SUPER + S", "Steam", { launch = "steam" })
 --o.bind("SUPER + ALT + S", "Shotwell", { launch = "Shotwell" })
 
-o.bind("XF86AudioRaiseVolume", "Volume up", "omarchy-audio-output-volume +1 ", { locked = true, repeating = true })
-o.bind("XF86AudioLowerVolume", "Volume down", "omarchy-audio-output-volume -1 ", { locked = true, repeating = true })
+o.bind("XF86AudioRaiseVolume", "Volume up", "omarchy-audio-output-volume +2 ", { locked = true, repeating = true })
+o.bind("XF86AudioLowerVolume", "Volume down", "omarchy-audio-output-volume -2 ", { locked = true, repeating = true })
 
 
