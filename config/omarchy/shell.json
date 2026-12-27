@@ -4,6 +4,12 @@
     "layout": {
       "center": [
         {
+          "format": "dddd h:mm AP",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "io.github.mattwolfgang.clock",
+          "verticalFormat": "HH\n—\nmm"
+        },
+        {
           "cities": [
             {
               "name": "Regina",
@@ -49,12 +55,6 @@
           ],
           "id": "omarchy.elsewhen",
           "units": "C"
-        },
-        {
-          "format": "dddd h:mm AP",
-          "formatAlt": "d MMMM 'W'ww yyyy",
-          "id": "io.github.mattwolfgang.clock",
-          "verticalFormat": "HH\n—\nmm"
         }
       ],
       "centerBegin": [
@@ -76,6 +76,17 @@
         },
         {
           "id": "omarchy.system-update"
+        },
+        {
+          "id": "ca.orospakr.ec-radar-weather",
+          "active": "auto",
+          "autoFix": {
+            "latitude": 50.4501,
+            "longitude": -104.618,
+            "accuracy": 25000,
+            "at": 1798254626727
+          },
+          "locations": []
         }
       ],
       "left": [
@@ -99,12 +110,19 @@
           "id": "omarchy.spacer"
         },
         {
+          "aggregateNet": false,
+          "hover": [
+            "uptime",
+            "gputemp"
+          ],
           "id": "io.github.diegopluna.argus",
+          "intervalSec": 1,
           "show": [
             "cpu",
-            "cputemp"
-          ],
-          "intervalSec": 1
+            "cputemp",
+            "io",
+            "net"
+          ]
         }
       ],
       "right": [
@@ -176,15 +194,17 @@
   "dock": {
     "pinned": [
       "folio",
+      "org.gnome.Nautilus",
       "omarchy-browser",
       "omarchy-terminal",
       "omacalc",
+      "gimp",
+      "Oxygen Not Included",
+      "org.freecad.FreeCAD",
       "omawrite",
       "cliamp",
       "Game Vibes",
-      "Oxygen Not Included",
-      "org.freecad.FreeCAD",
-      "gimp",
+      "omacut",
       "omarchy-agent"
     ],
     "visibility": "hidden"
